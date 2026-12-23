@@ -1,0 +1,10 @@
+{
+  "client_id": "https://dsanchesgm.github.io/hobby-practice-1/client.json",
+  "client_name": "Hobby Practice 1",
+  "redirect_uris": ["http://127.0.0.1:32100/cimd/callback"],
+  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_methods_supported": ["none"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "scope": "mcp:read"
+}
